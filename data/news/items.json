@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -245,6 +245,7 @@
    "https://openai.com/index/braintrust",
    "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
    "https://openai.com/index/bringing-chatgpt-to-genaimil",
+   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "https://openai.com/index/broad-access-through-consistent-standards",
    "https://openai.com/index/browsecomp",
    "https://openai.com/index/bug-bounty-program",
@@ -1008,6 +1009,7 @@
    "https://openai.com/index/openai-appoints-denise-dresser",
    "https://openai.com/index/openai-appoints-retired-us-army-general",
    "https://openai.com/index/openai-available-at-fedramp-moderate",
+   "https://openai.com/index/openai-aws-reinvent-2026",
    "https://openai.com/index/openai-baselines-acktr-a2c",
    "https://openai.com/index/openai-baselines-dqn",
    "https://openai.com/index/openai-baselines-ppo",
@@ -2046,7 +2048,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-11-22",
    "https://docs.claude.com/en/release-notes/overview#2026-11-24",
    "https://docs.claude.com/en/release-notes/overview#2026-11-25",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-01"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-01",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-03"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2194,6 +2197,48 @@
   ]
  },
  "items": [
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-03",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-03",
+   "points": [
+    "December 1, 2026\nWe’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.\nWe’ve "
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-03",
+   "points": [
+    "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/openai-aws-reinvent-2026",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "date": "2026-12-01",
+   "open_weights": false,
+   "fetched": "2026-12-03",
+   "points": [
+    "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+   ],
+   "pending": true
+  },
   {
    "key": "https://platform.openai.com/docs/changelog#2026-12-01",
    "company": "OpenAI",
