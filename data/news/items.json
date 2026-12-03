@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -40,13 +40,18 @@
    "https://openai.com/business/customer-stories/amplitude",
    "https://openai.com/business/customer-stories/blue-j",
    "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "https://openai.com/business/customer-stories/godaddy",
    "https://openai.com/business/customer-stories/gondola",
    "https://openai.com/business/customer-stories/hebbia",
    "https://openai.com/business/customer-stories/holiday-extras-dots",
    "https://openai.com/business/customer-stories/holidays-extras-codex",
    "https://openai.com/business/customer-stories/ifood",
    "https://openai.com/business/customer-stories/intentful-dots",
+   "https://openai.com/business/customer-stories/intuit",
+   "https://openai.com/business/customer-stories/leave-a-nest",
+   "https://openai.com/business/customer-stories/momentic",
    "https://openai.com/business/customer-stories/netomi-2026",
+   "https://openai.com/business/customer-stories/pillsbury",
    "https://openai.com/business/customer-stories/revolut",
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "https://openai.com/business/customer-stories/shield",
@@ -513,6 +518,7 @@
    "https://openai.com/index/expanding-on-sycophancy",
    "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
    "https://openai.com/index/expanding-our-presence-in-brazil",
+   "https://openai.com/index/expanding-our-salesforce-partnership",
    "https://openai.com/index/expanding-stargate-to-michigan",
    "https://openai.com/index/expedia-jochen-koedijk",
    "https://openai.com/index/expert-council-on-well-being-and-ai",
@@ -682,6 +688,7 @@
    "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
    "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
    "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+   "https://openai.com/index/how-we-measure-alignment",
    "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
    "https://openai.com/index/how-we-will-do-better-for-australia",
    "https://openai.com/index/hp-frontier-partnership",
@@ -840,6 +847,7 @@
    "https://openai.com/index/jiostar-vijay-seshadri",
    "https://openai.com/index/john-deere-justin-rose",
    "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+   "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "https://openai.com/index/jukebox",
    "https://openai.com/index/jump-trading",
    "https://openai.com/index/k-12-educators-practical-skills",
@@ -1334,6 +1342,7 @@
    "https://openai.com/index/testing-robustness",
    "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training",
    "https://openai.com/index/the-defenders-window",
+   "https://openai.com/index/the-demand-for-frontier-intelligence",
    "https://openai.com/index/the-den-family-social",
    "https://openai.com/index/the-eternal-complement",
    "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
@@ -1467,7 +1476,8 @@
    "https://platform.openai.com/docs/changelog#2026-11-20",
    "https://platform.openai.com/docs/changelog#2026-11-21",
    "https://platform.openai.com/docs/changelog#2026-11-25",
-   "https://platform.openai.com/docs/changelog#2026-12-01"
+   "https://platform.openai.com/docs/changelog#2026-12-01",
+   "https://platform.openai.com/docs/changelog#2026-12-04"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -1695,6 +1705,7 @@
    "https://www.anthropic.com/news/investing-in-energy-to-secure-america-s-ai-future",
    "https://www.anthropic.com/news/ipo-close",
    "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
+   "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
    "https://www.anthropic.com/news/krishna-rao-joins-anthropic",
    "https://www.anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
@@ -1789,6 +1800,7 @@
    "https://www.anthropic.com/news/where-stand-department-war",
    "https://www.anthropic.com/news/widening-conversation-ai",
    "https://www.anthropic.com/news/zoom-partnership-and-investment",
+   "https://www.anthropic.com/research/2026-midterms",
    "https://www.anthropic.com/research/2028-ai-leadership",
    "https://www.anthropic.com/research/81k-economics",
    "https://www.anthropic.com/research/AI-assistance-coding-skills",
@@ -1907,6 +1919,7 @@
    "https://www.anthropic.com/research/exploit-evals",
    "https://www.anthropic.com/research/exploring-model-welfare",
    "https://www.anthropic.com/research/features-as-classifiers",
+   "https://www.anthropic.com/research/finding-logic-bugs",
    "https://www.anthropic.com/research/forecasting-rare-behaviors",
    "https://www.anthropic.com/research/formal-verification",
    "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
@@ -1915,6 +1928,7 @@
    "https://www.anthropic.com/research/global-workspace",
    "https://www.anthropic.com/research/golden-gate-claude",
    "https://www.anthropic.com/research/harness-design-long-running-apps",
+   "https://www.anthropic.com/research/honeytokens",
    "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
    "https://www.anthropic.com/research/how-australia-uses-claude",
    "https://www.anthropic.com/research/how-canada-uses-claude",
@@ -2014,6 +2028,7 @@
    "https://www.anthropic.com/research/trustworthy-agents",
    "https://www.anthropic.com/research/values-wild",
    "https://www.anthropic.com/research/vibe-physics",
+   "https://www.anthropic.com/research/wellbeing-ai-use",
    "https://www.anthropic.com/research/what-work-can-robots-do",
    "https://www.anthropic.com/research/working-with-ai",
    "https://www.anthropic.com/research/writing-tools-for-agents",
@@ -2049,7 +2064,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-11-24",
    "https://docs.claude.com/en/release-notes/overview#2026-11-25",
    "https://docs.claude.com/en/release-notes/overview#2026-12-01",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-03"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-03",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-04"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2198,6 +2214,112 @@
  },
  "items": [
   {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-04",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-04",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "Health alerts\nDecember, 2026\nDec 3\nReleased Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configur"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-04",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-04",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "December 3, 2026\nWe’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload I"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/how-we-measure-alignment",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "title": "How we measure alignment",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/intuit",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/pillsbury",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/2026-midterms",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "title": "Looking back on the 2026 midterms",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/honeytokens",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "title": "Containing AI agents with honeytokens",
+   "date": "2026-12-03",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [],
+   "pending": true
+  },
+  {
    "key": "https://docs.claude.com/en/release-notes/overview#2026-12-03",
    "company": "Anthropic",
    "source": "claude-release-notes",
@@ -2209,6 +2331,102 @@
    "points": [
     "December 1, 2026\nWe’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.\nWe’ve "
    ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "title": "The demand for frontier intelligence",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/leave-a-nest",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/godaddy",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/momentic",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "title": "Momentic builds software tests that adapt as products change",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [
+    "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/finding-logic-bugs",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "date": "2026-12-02",
+   "open_weights": false,
+   "fetched": "2026-12-04",
+   "points": [],
    "pending": true
   },
   {
