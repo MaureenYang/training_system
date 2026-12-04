@@ -253,6 +253,10 @@ Rate limits
 Spend limits
 Admin APIs
 Error codes
+Home
+Training
+Agents API
+GPT-Live
 Overview Agent Access ChatGPT + Codex user docs Use cases
 DocsOverview
 Home
@@ -300,6 +304,7 @@ Quickstart
 Request a client ID
 Identity
 On your website
+In your iOS or Android app
 In your ChatGPT plugin
 Account security notification
 ChatGPT plan usage

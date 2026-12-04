@@ -2169,6 +2169,7 @@
    "hf:Qwen:Qwen3.8-Flash-Next:2026-08-24",
    "hf:Qwen:Qwen3.8:2026-08-05",
    "hf:Qwen:Qwen3.8:2026-08-13",
+   "hf:Qwen:Qwen4:2026-12-03",
    "hf:Qwen:SAE-Res-Qwen3-W128K-L0_100:2026-04-27",
    "hf:Qwen:SAE-Res-Qwen3-W32K-L0_100:2026-04-27",
    "hf:Qwen:SAE-Res-Qwen3-W32K-L0_50:2026-04-27",
@@ -2240,6 +2241,31 @@
     "December 3, 2026\nWe’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload I"
    ],
    "pending": true
+  },
+  {
+   "key": "hf:Qwen:Qwen4:2026-12-03",
+   "company": "Qwen",
+   "source": "qwen-hf",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "title": "Qwen 新權重上架：Qwen4（共 2 個版本）",
+   "date": "2026-12-03",
+   "open_weights": true,
+   "hf_ids": [
+    "Qwen/Qwen4-35B-A3B-FP8",
+    "Qwen/Qwen4-35B-A3B"
+   ],
+   "fetched": "2026-12-04",
+   "points": [
+    "版本：Qwen/Qwen4-35B-A3B-FP8、Qwen/Qwen4-35B-A3B"
+   ],
+   "pending": true,
+   "hf": {
+    "params_b": 56.8,
+    "license": "apache-2.0",
+    "downloads": 10,
+    "pipeline": "image-text-to-text",
+    "gguf": []
+   }
   },
   {
    "key": "https://openai.com/index/how-we-measure-alignment",
