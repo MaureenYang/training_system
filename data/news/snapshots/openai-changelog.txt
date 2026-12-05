@@ -90,6 +90,7 @@ Configuring Agents
 Sessions
 Run and continue sessions
 Events and items
+Memory and history
 Manage sessions
 Scheduled automations
 Automatic review
@@ -257,7 +258,7 @@ Home
 Training
 Agents API
 GPT-Live
-Overview Agent Access ChatGPT + Codex user docs Use cases
+Overview Agent Access Ads ChatGPT + Codex user docs Use cases
 DocsOverview
 Home
 Quickstart
@@ -343,21 +344,16 @@ Campaign Management
 Bidding & Budgets
 Targeting
 Product Feeds
+Upload creative assets
 Hotel Feeds (limited beta)
 Conversion Tracking
 Reporting
+Insights queries
 Troubleshooting
 Account Management
 API Reference
+Introduction
 Authentication
-Ad Account
-Audit Logs
-Campaigns
-Ad Groups
-Ads
-Insights
-Files
-Conversion Setup
 Home
 Get started
 Trigger workspace agent runs
@@ -642,7 +638,7 @@ Events
 Blog
 Company blog
 Developer blog
-Showcase
+Showcase API playground
 DocsShowcase
 All posts
 Recent

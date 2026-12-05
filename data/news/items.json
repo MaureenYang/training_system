@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -55,6 +55,7 @@
    "https://openai.com/business/customer-stories/revolut",
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "https://openai.com/business/customer-stories/shield",
+   "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "https://openai.com/business/customer-stories/smart-biz-it-dots",
    "https://openai.com/business/customer-stories/sumitomo-life",
    "https://openai.com/business/enabling-a-data-driven-workforce-webinar",
@@ -509,6 +510,7 @@
    "https://openai.com/index/evolved-policy-gradients",
    "https://openai.com/index/evolving-our-structure",
    "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+   "https://openai.com/index/expanding-ai-access-california-government",
    "https://openai.com/index/expanding-ai-access-us-government",
    "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
    "https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide",
@@ -1477,7 +1479,8 @@
    "https://platform.openai.com/docs/changelog#2026-11-21",
    "https://platform.openai.com/docs/changelog#2026-11-25",
    "https://platform.openai.com/docs/changelog#2026-12-01",
-   "https://platform.openai.com/docs/changelog#2026-12-04"
+   "https://platform.openai.com/docs/changelog#2026-12-04",
+   "https://platform.openai.com/docs/changelog#2026-12-05"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -1956,6 +1959,7 @@
    "https://www.anthropic.com/research/many-shot-jailbreaking",
    "https://www.anthropic.com/research/mapping-mind-language-model",
    "https://www.anthropic.com/research/measuring-agent-autonomy",
+   "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
    "https://www.anthropic.com/research/measuring-model-persuasiveness",
    "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
@@ -2065,7 +2069,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-11-25",
    "https://docs.claude.com/en/release-notes/overview#2026-12-01",
    "https://docs.claude.com/en/release-notes/overview#2026-12-03",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-04"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-04",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-05"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2214,6 +2219,74 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-05",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-05",
+   "open_weights": false,
+   "fetched": "2026-12-05",
+   "points": [
+    "Memory and history\nOverview Agent Access Ads ChatGPT + Codex user docs Use cases\nUpload creative assets\nInsights queries\nIntroduction\nShowcase API playground"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-05",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-05",
+   "open_weights": false,
+   "fetched": "2026-12-05",
+   "points": [
+    "December 4, 2026\nFile checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re s"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/expanding-ai-access-california-government",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Expanding AI access for California’s public servants",
+   "date": "2026-12-04",
+   "open_weights": false,
+   "fetched": "2026-12-05",
+   "points": [
+    "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "date": "2026-12-04",
+   "open_weights": false,
+   "fetched": "2026-12-05",
+   "points": [
+    "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "date": "2026-12-04",
+   "open_weights": false,
+   "fetched": "2026-12-05",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://platform.openai.com/docs/changelog#2026-12-04",
    "company": "OpenAI",
