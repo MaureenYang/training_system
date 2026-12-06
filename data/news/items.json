@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -850,6 +850,7 @@
    "https://openai.com/index/john-deere-justin-rose",
    "https://openai.com/index/joint-statement-from-openai-and-microsoft",
    "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "https://openai.com/index/jukebox",
    "https://openai.com/index/jump-trading",
    "https://openai.com/index/k-12-educators-practical-skills",
@@ -1480,7 +1481,8 @@
    "https://platform.openai.com/docs/changelog#2026-11-25",
    "https://platform.openai.com/docs/changelog#2026-12-01",
    "https://platform.openai.com/docs/changelog#2026-12-04",
-   "https://platform.openai.com/docs/changelog#2026-12-05"
+   "https://platform.openai.com/docs/changelog#2026-12-05",
+   "https://platform.openai.com/docs/changelog#2026-12-06"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -1708,6 +1710,7 @@
    "https://www.anthropic.com/news/investing-in-energy-to-secure-america-s-ai-future",
    "https://www.anthropic.com/news/ipo-close",
    "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
+   "https://www.anthropic.com/news/joint-statement-cryptography",
    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
    "https://www.anthropic.com/news/krishna-rao-joins-anthropic",
@@ -2219,6 +2222,46 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-06",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-06",
+   "open_weights": false,
+   "fetched": "2026-12-06",
+   "points": [
+    "v1/organization\nv1/organization/service_tier_settings\nv1/organization/api_key_settings\nUse an Admin API key to read and update your organization’s profile and settings. Set its display name and descri"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "date": "2026-12-05",
+   "open_weights": false,
+   "fetched": "2026-12-06",
+   "points": [
+    "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "date": "2026-12-05",
+   "open_weights": false,
+   "fetched": "2026-12-06",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://platform.openai.com/docs/changelog#2026-12-05",
    "company": "OpenAI",
