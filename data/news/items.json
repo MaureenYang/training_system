@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -1482,7 +1482,8 @@
    "https://platform.openai.com/docs/changelog#2026-12-01",
    "https://platform.openai.com/docs/changelog#2026-12-04",
    "https://platform.openai.com/docs/changelog#2026-12-05",
-   "https://platform.openai.com/docs/changelog#2026-12-06"
+   "https://platform.openai.com/docs/changelog#2026-12-06",
+   "https://platform.openai.com/docs/changelog#2026-12-08"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -2008,6 +2009,7 @@
    "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
    "https://www.anthropic.com/research/small-samples-poison",
    "https://www.anthropic.com/research/smart-contracts",
+   "https://www.anthropic.com/research/social-science-rct",
    "https://www.anthropic.com/research/softmax-linear-units",
    "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
    "https://www.anthropic.com/research/statistical-approach-to-model-evals",
@@ -2037,6 +2039,7 @@
    "https://www.anthropic.com/research/vibe-physics",
    "https://www.anthropic.com/research/wellbeing-ai-use",
    "https://www.anthropic.com/research/what-work-can-robots-do",
+   "https://www.anthropic.com/research/working-papers/2026-03",
    "https://www.anthropic.com/research/working-with-ai",
    "https://www.anthropic.com/research/writing-tools-for-agents",
    "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
@@ -2222,6 +2225,44 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-08",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-08",
+   "open_weights": false,
+   "fetched": "2026-12-08",
+   "points": [
+    "Dec 6\nReleased OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.\nDec 2\nReleased OpenAI Go SDK 4.0 with sup"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/social-science-rct",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "title": "Can coding agents accelerate social science?",
+   "date": "2026-12-07",
+   "open_weights": false,
+   "fetched": "2026-12-08",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/working-papers/2026-03",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/working-papers/2026-03",
+   "title": "Coding Agents in the Social Sciences",
+   "date": "2026-12-07",
+   "open_weights": false,
+   "fetched": "2026-12-08",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://platform.openai.com/docs/changelog#2026-12-06",
    "company": "OpenAI",
