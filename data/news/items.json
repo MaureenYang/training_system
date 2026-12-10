@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -681,6 +681,7 @@
    "https://openai.com/index/how-confessions-can-keep-language-models-honest",
    "https://openai.com/index/how-countries-can-end-the-capability-overhang",
    "https://openai.com/index/how-enterprises-put-ai-to-work",
+   "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "https://openai.com/index/how-news-organizations-are-using-ai",
    "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections",
    "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
@@ -912,6 +913,7 @@
    "https://openai.com/index/match-group",
    "https://openai.com/index/mattels-iconic-brands",
    "https://openai.com/index/mavenagi",
+   "https://openai.com/index/mazda-openai-automotive-design-astra",
    "https://openai.com/index/measuring-goodharts-law",
    "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
    "https://openai.com/index/memory-and-new-controls-for-chatgpt",
@@ -1421,6 +1423,7 @@
    "https://openai.com/index/viable",
    "https://openai.com/index/video-generation-models-as-world-simulators",
    "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
+   "https://openai.com/index/violence-interventions-in-chatgpt",
    "https://openai.com/index/virgin-atlantic",
    "https://openai.com/index/virgin-atlantic-oliver-byers",
    "https://openai.com/index/virgin-atlantic/chatgpt-work",
@@ -1971,6 +1974,7 @@
    "https://www.anthropic.com/research/measuring-model-persuasiveness",
    "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
    "https://www.anthropic.com/research/migrating-api-to-rust",
+   "https://www.anthropic.com/research/multi-agent-governance",
    "https://www.anthropic.com/research/multi-agent-research-system",
    "https://www.anthropic.com/research/multiagent-systems",
    "https://www.anthropic.com/research/mythos-preview",
@@ -2043,6 +2047,8 @@
    "https://www.anthropic.com/research/vibe-physics",
    "https://www.anthropic.com/research/wellbeing-ai-use",
    "https://www.anthropic.com/research/what-work-can-robots-do",
+   "https://www.anthropic.com/research/working-papers/2026-01",
+   "https://www.anthropic.com/research/working-papers/2026-02",
    "https://www.anthropic.com/research/working-papers/2026-03",
    "https://www.anthropic.com/research/working-with-ai",
    "https://www.anthropic.com/research/writing-tools-for-agents",
@@ -2081,7 +2087,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-03",
    "https://docs.claude.com/en/release-notes/overview#2026-12-04",
    "https://docs.claude.com/en/release-notes/overview#2026-12-05",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-09"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-09",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-10"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2230,6 +2237,98 @@
   ]
  },
  "items": [
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-10",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [
+    "December 9, 2026\nWe’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, "
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "date": "2026-12-09",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [
+    "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "date": "2026-12-09",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [
+    "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "title": "How much water and electricity does AI use?",
+   "date": "2026-12-09",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [
+    "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/multi-agent-governance",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "title": "The political economy of multi-agent governance",
+   "date": "2026-12-09",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/working-papers/2026-01",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/working-papers/2026-01",
+   "title": "An Evidence Review of Worker Retraining",
+   "date": "2026-12-09",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/working-papers/2026-02",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/working-papers/2026-02",
+   "title": "Economic Scenarios for Transformative AI",
+   "date": "2026-12-09",
+   "open_weights": false,
+   "fetched": "2026-12-10",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://docs.claude.com/en/release-notes/overview#2026-12-09",
    "company": "Anthropic",
