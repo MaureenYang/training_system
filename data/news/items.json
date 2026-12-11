@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -672,6 +672,7 @@
    "https://openai.com/index/higgsfield-longer-videos-voice",
    "https://openai.com/index/hindsight-experience-replay",
    "https://openai.com/index/holiday-extras",
+   "https://openai.com/index/honoring-human-rights-defenders",
    "https://openai.com/index/horizon-1000",
    "https://openai.com/index/how-agents-are-transforming-work",
    "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
@@ -836,6 +837,7 @@
    "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
    "https://openai.com/index/intuit-partnership",
    "https://openai.com/index/investing-in-merge-labs",
+   "https://openai.com/index/investing-in-san-francisco-housing",
    "https://openai.com/index/invideo-ai",
    "https://openai.com/index/invideo-builds-with-gpt-6-astra",
    "https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
@@ -1184,6 +1186,7 @@
    "https://openai.com/index/rakuten-2024",
    "https://openai.com/index/ramp",
    "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "https://openai.com/index/red-teaming-network",
    "https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2",
    "https://openai.com/index/reimagining-advertising-with-ai",
@@ -1459,6 +1462,7 @@
    "https://openai.com/index/zenken",
    "https://openai.com/index/zico-kolter-joins-openais-board-of-directors",
    "https://openai.com/openai-o1-contributions",
+   "https://openai.com/policies/au-privacy-information",
    "https://openai.com/signals/research/2026q1-update"
   ],
   "openai-changelog": [
@@ -1767,6 +1771,7 @@
    "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
    "https://www.anthropic.com/news/releasing-claude-instant-1-2",
    "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+   "https://www.anthropic.com/news/risk-report-updates",
    "https://www.anthropic.com/news/roadshow-launch",
    "https://www.anthropic.com/news/rwandan-government-partnership-ai-education",
    "https://www.anthropic.com/news/s1-sec",
@@ -1825,6 +1830,7 @@
    "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
    "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
    "https://www.anthropic.com/research/accelerating-scientific-research",
+   "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
    "https://www.anthropic.com/research/advanced-tool-use",
    "https://www.anthropic.com/research/agentic-misalignment",
    "https://www.anthropic.com/research/agents-in-biology",
@@ -2050,6 +2056,7 @@
    "https://www.anthropic.com/research/working-papers/2026-01",
    "https://www.anthropic.com/research/working-papers/2026-02",
    "https://www.anthropic.com/research/working-papers/2026-03",
+   "https://www.anthropic.com/research/working-papers/2026-04",
    "https://www.anthropic.com/research/working-with-ai",
    "https://www.anthropic.com/research/writing-tools-for-agents",
    "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
@@ -2088,7 +2095,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-04",
    "https://docs.claude.com/en/release-notes/overview#2026-12-05",
    "https://docs.claude.com/en/release-notes/overview#2026-12-09",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-10"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-10",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-11"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2237,6 +2245,112 @@
   ]
  },
  "items": [
+  {
+   "key": "https://www.anthropic.com/news/risk-report-updates",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "date": "2026-12-11",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-11",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-11",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [
+    "December 10, 2026\nYou can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and s"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/investing-in-san-francisco-housing",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "title": "Investing in San Francisco",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [
+    "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/honoring-human-rights-defenders",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "title": "Honoring human rights defenders",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [
+    "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/policies/au-privacy-information",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "title": "Additional privacy information for Australian users",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [
+    "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "title": "Reconstructing molecular structures with AI",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [
+    "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "title": "Understanding the acceleration in AI capabilities",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/working-papers/2026-04",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/working-papers/2026-04",
+   "title": "Recursive Self-Improvement and the Pace of AI Progress",
+   "date": "2026-12-10",
+   "open_weights": false,
+   "fetched": "2026-12-11",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://docs.claude.com/en/release-notes/overview#2026-12-10",
    "company": "Anthropic",
