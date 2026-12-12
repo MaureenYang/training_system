@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -50,6 +50,7 @@
    "https://openai.com/business/customer-stories/intuit",
    "https://openai.com/business/customer-stories/leave-a-nest",
    "https://openai.com/business/customer-stories/momentic",
+   "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "https://openai.com/business/customer-stories/netomi-2026",
    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "https://openai.com/business/customer-stories/pillsbury",
@@ -775,6 +776,7 @@
    "https://openai.com/index/introducing-gpt-6-1-sol",
    "https://openai.com/index/introducing-gpt-6-1-terra",
    "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "https://openai.com/index/introducing-gpt-6-3-astra",
    "https://openai.com/index/introducing-gpt-6-cyber",
    "https://openai.com/index/introducing-gpt-6-sol-and-luna",
    "https://openai.com/index/introducing-gpt-live",
@@ -1493,7 +1495,8 @@
    "https://platform.openai.com/docs/changelog#2026-12-04",
    "https://platform.openai.com/docs/changelog#2026-12-05",
    "https://platform.openai.com/docs/changelog#2026-12-06",
-   "https://platform.openai.com/docs/changelog#2026-12-08"
+   "https://platform.openai.com/docs/changelog#2026-12-08",
+   "https://platform.openai.com/docs/changelog#2026-12-12"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -2096,7 +2099,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-05",
    "https://docs.claude.com/en/release-notes/overview#2026-12-09",
    "https://docs.claude.com/en/release-notes/overview#2026-12-10",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-11"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-11",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-12"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2245,6 +2249,62 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-12",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-12",
+   "open_weights": false,
+   "fetched": "2026-12-12",
+   "points": [
+    "Using GPT-6.3\nPersistent reasoning\nAudio understanding\nVideo understanding\nVideo understanding\nAudio understanding\nEvaluating and tuning GPT-Live conversations with Audio Understanding\ngpt-6.3-astra\nG"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-12",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-12",
+   "open_weights": false,
+   "fetched": "2026-12-12",
+   "points": [
+    "December 11, 2026\nThe Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue "
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "Introducing GPT‑6.3 Astra",
+   "date": "2026-12-11",
+   "open_weights": false,
+   "fetched": "2026-12-12",
+   "points": [
+    "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "date": "2026-12-11",
+   "open_weights": false,
+   "fetched": "2026-12-12",
+   "points": [
+    "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+   ],
+   "pending": true
+  },
   {
    "key": "https://www.anthropic.com/news/risk-report-updates",
    "company": "Anthropic",
