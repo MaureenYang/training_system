@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -50,6 +50,7 @@
    "https://openai.com/business/customer-stories/intentful-dots",
    "https://openai.com/business/customer-stories/intuit",
    "https://openai.com/business/customer-stories/leave-a-nest",
+   "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "https://openai.com/business/customer-stories/mixi-codex",
    "https://openai.com/business/customer-stories/momentic",
    "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -481,6 +482,7 @@
    "https://openai.com/index/dota-2",
    "https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning",
    "https://openai.com/index/duolingo",
+   "https://openai.com/index/dynamic-weird-machine-programming",
    "https://openai.com/index/economic-impacts",
    "https://openai.com/index/economic-impacts-research",
    "https://openai.com/index/edu-for-countries",
@@ -1371,6 +1373,7 @@
    "https://openai.com/index/the-future-of-the-firm",
    "https://openai.com/index/the-instruction-hierarchy",
    "https://openai.com/index/the-international-2018-results",
+   "https://openai.com/index/the-judgement-bubble",
    "https://openai.com/index/the-kings-trust-and-openai",
    "https://openai.com/index/the-met-museum",
    "https://openai.com/index/the-next-chapter-for-ai-in-the-eu",
@@ -1674,6 +1677,7 @@
    "https://www.anthropic.com/news/developing-computer-use",
    "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
    "https://www.anthropic.com/news/disrupting-AI-espionage",
+   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "https://www.anthropic.com/news/distillation-defenses",
    "https://www.anthropic.com/news/donate-public-first-action",
    "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
@@ -1765,6 +1769,7 @@
    "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
    "https://www.anthropic.com/news/physical-ai",
    "https://www.anthropic.com/news/policy",
+   "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
    "https://www.anthropic.com/news/policy-recap-q4-2023",
    "https://www.anthropic.com/news/political-even-handedness",
    "https://www.anthropic.com/news/position-open-weights-models",
@@ -2113,7 +2118,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-10",
    "https://docs.claude.com/en/release-notes/overview#2026-12-11",
    "https://docs.claude.com/en/release-notes/overview#2026-12-12",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-15"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-15",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-16"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2263,6 +2269,86 @@
   ]
  },
  "items": [
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-16",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-16",
+   "open_weights": false,
+   "fetched": "2026-12-16",
+   "points": [
+    "December 16, 2026\nAPI tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.\nAPI tracing now covers compactio"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/the-judgement-bubble",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "title": "The judgement bubble",
+   "date": "2026-12-15",
+   "open_weights": false,
+   "fetched": "2026-12-16",
+   "points": [
+    "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/dynamic-weird-machine-programming",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
+   "date": "2026-12-15",
+   "open_weights": false,
+   "fetched": "2026-12-16",
+   "points": [
+    "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "date": "2026-12-15",
+   "open_weights": false,
+   "fetched": "2026-12-16",
+   "points": [
+    "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "title": "Disrupting a deceptive recruitment operation",
+   "date": "2026-12-15",
+   "open_weights": false,
+   "fetched": "2026-12-16",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "date": "2026-12-15",
+   "open_weights": false,
+   "fetched": "2026-12-16",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://openai.com/index/enterprise-ai-in-2027",
    "company": "OpenAI",
