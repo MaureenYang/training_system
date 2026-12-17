@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -39,8 +39,10 @@
    "https://openai.com/business/customer-stories/ada",
    "https://openai.com/business/customer-stories/amplitude",
    "https://openai.com/business/customer-stories/blue-j",
+   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "https://openai.com/business/customer-stories/clay-plugins-openai",
    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "https://openai.com/business/customer-stories/godaddy",
    "https://openai.com/business/customer-stories/gondola",
    "https://openai.com/business/customer-stories/hebbia",
@@ -1508,7 +1510,8 @@
    "https://platform.openai.com/docs/changelog#2026-12-06",
    "https://platform.openai.com/docs/changelog#2026-12-08",
    "https://platform.openai.com/docs/changelog#2026-12-12",
-   "https://platform.openai.com/docs/changelog#2026-12-15"
+   "https://platform.openai.com/docs/changelog#2026-12-15",
+   "https://platform.openai.com/docs/changelog#2026-12-17"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -1750,6 +1753,7 @@
    "https://www.anthropic.com/news/mike-krieger-joins-anthropic",
    "https://www.anthropic.com/news/milan-office-opening",
    "https://www.anthropic.com/news/model-context-protocol",
+   "https://www.anthropic.com/news/model-hardware-standard-arm",
    "https://www.anthropic.com/news/model-hardware-standard-research-preview",
    "https://www.anthropic.com/news/model-safety-bug-bounty",
    "https://www.anthropic.com/news/models",
@@ -2119,7 +2123,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-11",
    "https://docs.claude.com/en/release-notes/overview#2026-12-12",
    "https://docs.claude.com/en/release-notes/overview#2026-12-15",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-16"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-16",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-17"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2269,6 +2274,74 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-17",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-17",
+   "open_weights": false,
+   "fetched": "2026-12-17",
+   "points": [
+    "v1/organization/webhook_endpoints\nv1/organization/webhook_event_types\nUse an Admin API key to list the webhook event types available to your organization, create an endpoint, and send a test event. Ch"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-17",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-17",
+   "open_weights": false,
+   "fetched": "2026-12-17",
+   "points": [
+    "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.\nIn the Compliance API Activity "
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "date": "2026-12-16",
+   "open_weights": false,
+   "fetched": "2026-12-17",
+   "points": [
+    "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "date": "2026-12-16",
+   "open_weights": false,
+   "fetched": "2026-12-17",
+   "points": [
+    "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "date": "2026-12-16",
+   "open_weights": false,
+   "fetched": "2026-12-17",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://docs.claude.com/en/release-notes/overview#2026-12-16",
    "company": "Anthropic",
