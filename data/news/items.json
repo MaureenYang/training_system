@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -1711,6 +1711,7 @@
    "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
    "https://www.anthropic.com/news/expanding-partnership-gsa",
    "https://www.anthropic.com/news/expanding-project-glasswing",
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "https://www.anthropic.com/news/expanding-support-for-scientists",
    "https://www.anthropic.com/news/fable-mythos-access",
    "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
@@ -2288,6 +2289,18 @@
   ]
  },
  "items": [
+  {
+   "key": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "title": "Expanding our safeguards on AI research",
+   "date": "2026-12-19",
+   "open_weights": false,
+   "fetched": "2026-12-20",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://platform.openai.com/docs/changelog#2026-12-19",
    "company": "OpenAI",
