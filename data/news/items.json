@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -36,6 +36,7 @@
    "https://openai.com/ads/customers/evernote",
    "https://openai.com/ads/customers/flipsnack",
    "https://openai.com/ads/customers/vistaprint",
+   "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "https://openai.com/business/customer-stories/ada",
    "https://openai.com/business/customer-stories/amplitude",
    "https://openai.com/business/customer-stories/blue-j",
@@ -61,6 +62,7 @@
    "https://openai.com/business/customer-stories/perfectted",
    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "https://openai.com/business/customer-stories/pillsbury",
+   "https://openai.com/business/customer-stories/qodo",
    "https://openai.com/business/customer-stories/revolut",
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "https://openai.com/business/customer-stories/shield",
@@ -543,6 +545,7 @@
    "https://openai.com/index/fair-use-benefits-everyone",
    "https://openai.com/index/fanatics-betting-gaming-andrea-ellis",
    "https://openai.com/index/fanatics-streamline-fan-experience",
+   "https://openai.com/index/faster-inference-with-etched",
    "https://openai.com/index/faster-physics-in-python",
    "https://openai.com/index/faulty-reward-functions",
    "https://openai.com/index/ffjord",
@@ -703,6 +706,7 @@
    "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work",
    "https://openai.com/index/how-to-connect-ai-usage-to-business-value",
    "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+   "https://openai.com/index/how-we-built-intelligent-ui",
    "https://openai.com/index/how-we-detect-frontier-model-misalignment",
    "https://openai.com/index/how-we-measure-alignment",
    "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
@@ -711,6 +715,7 @@
    "https://openai.com/index/hsp-gruppe",
    "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
    "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+   "https://openai.com/index/human-oversight-of-ai-research",
    "https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise",
    "https://openai.com/index/hygh",
    "https://openai.com/index/image-generation-api",
@@ -790,6 +795,7 @@
    "https://openai.com/index/introducing-gpt-6-cyber",
    "https://openai.com/index/introducing-gpt-6-sol-and-luna",
    "https://openai.com/index/introducing-gpt-live",
+   "https://openai.com/index/introducing-gpt-live-1-2",
    "https://openai.com/index/introducing-gpt-live-1-in-the-api",
    "https://openai.com/index/introducing-gpt-oss",
    "https://openai.com/index/introducing-gpt-oss-safeguard",
@@ -925,6 +931,7 @@
    "https://openai.com/index/mapping-ai-jobs-transition-eu",
    "https://openai.com/index/march-20-chatgpt-outage",
    "https://openai.com/index/march-funding-updates",
+   "https://openai.com/index/market-beyond-your-means",
    "https://openai.com/index/match-group",
    "https://openai.com/index/mattels-iconic-brands",
    "https://openai.com/index/mavenagi",
@@ -1513,7 +1520,8 @@
    "https://platform.openai.com/docs/changelog#2026-12-08",
    "https://platform.openai.com/docs/changelog#2026-12-12",
    "https://platform.openai.com/docs/changelog#2026-12-15",
-   "https://platform.openai.com/docs/changelog#2026-12-17"
+   "https://platform.openai.com/docs/changelog#2026-12-17",
+   "https://platform.openai.com/docs/changelog#2026-12-19"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -2024,6 +2032,7 @@
    "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
    "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
    "https://www.anthropic.com/research/probes-catch-sleeper-agents",
+   "https://www.anthropic.com/research/progress-on-flashprove",
    "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
    "https://www.anthropic.com/research/project-fetch-phase-two",
    "https://www.anthropic.com/research/project-fetch-robot-dog",
@@ -2083,6 +2092,7 @@
    "https://www.anthropic.com/research/working-papers/2026-02",
    "https://www.anthropic.com/research/working-papers/2026-03",
    "https://www.anthropic.com/research/working-papers/2026-04",
+   "https://www.anthropic.com/research/working-papers/2026-05",
    "https://www.anthropic.com/research/working-with-ai",
    "https://www.anthropic.com/research/writing-tools-for-agents",
    "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
@@ -2127,7 +2137,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-15",
    "https://docs.claude.com/en/release-notes/overview#2026-12-16",
    "https://docs.claude.com/en/release-notes/overview#2026-12-17",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-18"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-18",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-19"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2277,6 +2288,156 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-19",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-19",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "Prebuilt agents\nCode review agent\nCI diagnosis agent\nSecurity review agent\ngpt-live-1.2\nGPT-Live-1.2 accepts live video input during a voice conversation. Set session.model to gpt-live-1.2 and include"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-19",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-19",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "December 18, 2026\nWe’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response inclu"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/human-oversight-of-ai-research",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/how-we-built-intelligent-ui",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/introducing-gpt-live-1-2",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/qodo",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/market-beyond-your-means",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "title": "Market beyond your means",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/faster-inference-with-etched",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "title": "From better models to faster inference with Etched",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [
+    "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/progress-on-flashprove",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/working-papers/2026-05",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/working-papers/2026-05",
+   "title": "AI for Scientific Discovery: How Researchers Use Claude",
+   "date": "2026-12-18",
+   "open_weights": false,
+   "fetched": "2026-12-19",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://docs.claude.com/en/release-notes/overview#2026-12-18",
    "company": "Anthropic",
