@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -301,6 +301,7 @@
    "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
    "https://openai.com/index/chatgpt-enterprise-spend-controls",
    "https://openai.com/index/chatgpt-expanding-world-of-work",
+   "https://openai.com/index/chatgpt-financial-services-updates",
    "https://openai.com/index/chatgpt-for-academic-researchers",
    "https://openai.com/index/chatgpt-for-excel",
    "https://openai.com/index/chatgpt-for-teachers",
@@ -1106,6 +1107,7 @@
    "https://openai.com/index/openai-pytorch",
    "https://openai.com/index/openai-research-assistant",
    "https://openai.com/index/openai-residency",
+   "https://openai.com/index/openai-safety-cases-update",
    "https://openai.com/index/openai-safety-update",
    "https://openai.com/index/openai-scholars",
    "https://openai.com/index/openai-scholars-2018-final-projects",
@@ -1129,6 +1131,7 @@
    "https://openai.com/index/openai-to-acquire-pierre",
    "https://openai.com/index/openai-to-acquire-promptfoo",
    "https://openai.com/index/openai-welcomes-cfo-cpo",
+   "https://openai.com/index/opening-an-openai-office-in-canada",
    "https://openai.com/index/operator-system-card",
    "https://openai.com/index/optimizing-chatgpt",
    "https://openai.com/index/oracle",
@@ -1528,7 +1531,8 @@
    "https://platform.openai.com/docs/changelog#2026-12-15",
    "https://platform.openai.com/docs/changelog#2026-12-17",
    "https://platform.openai.com/docs/changelog#2026-12-19",
-   "https://platform.openai.com/docs/changelog#2026-12-22"
+   "https://platform.openai.com/docs/changelog#2026-12-22",
+   "https://platform.openai.com/docs/changelog#2026-12-23"
   ],
   "anthropic-site": [
    "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
@@ -2037,6 +2041,7 @@
    "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
    "https://www.anthropic.com/research/off-switch-dual-use",
    "https://www.anthropic.com/research/open-source-circuit-tracing",
+   "https://www.anthropic.com/research/oss-scanner-dec-2026",
    "https://www.anthropic.com/research/persona-selection-model",
    "https://www.anthropic.com/research/persona-vectors",
    "https://www.anthropic.com/research/petri-open-source-auditing",
@@ -2100,6 +2105,7 @@
    "https://www.anthropic.com/research/vibe-physics",
    "https://www.anthropic.com/research/wellbeing-ai-use",
    "https://www.anthropic.com/research/what-work-can-robots-do",
+   "https://www.anthropic.com/research/will-claude-discover-dark-matter",
    "https://www.anthropic.com/research/working-papers/2026-01",
    "https://www.anthropic.com/research/working-papers/2026-02",
    "https://www.anthropic.com/research/working-papers/2026-03",
@@ -2151,7 +2157,8 @@
    "https://docs.claude.com/en/release-notes/overview#2026-12-17",
    "https://docs.claude.com/en/release-notes/overview#2026-12-18",
    "https://docs.claude.com/en/release-notes/overview#2026-12-19",
-   "https://docs.claude.com/en/release-notes/overview#2026-12-22"
+   "https://docs.claude.com/en/release-notes/overview#2026-12-22",
+   "https://docs.claude.com/en/release-notes/overview#2026-12-23"
   ],
   "deepseek-news": [
    "https://api-docs.deepseek.com/news#2026-10-17",
@@ -2301,6 +2308,100 @@
   ]
  },
  "items": [
+  {
+   "key": "https://platform.openai.com/docs/changelog#2026-12-23",
+   "company": "OpenAI",
+   "source": "openai-changelog",
+   "url": "https://platform.openai.com/docs/changelog",
+   "title": "OpenAI API Changelog 更新",
+   "date": "2026-12-23",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [
+    "Meetings\nCheck an agent’s work\nInspect one day’s charges\nUse an Admin API key to call GET /v1/organization/costs. Set start_time to midnight UTC and end_time to the next midnight, both in Unix seconds"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://docs.claude.com/en/release-notes/overview#2026-12-23",
+   "company": "Anthropic",
+   "source": "claude-release-notes",
+   "url": "https://docs.claude.com/en/release-notes/overview",
+   "title": "Claude Platform Release Notes 更新",
+   "date": "2026-12-23",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [
+    "December 22, 2026\nClaude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics AP"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/chatgpt-financial-services-updates",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "date": "2026-12-22",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [
+    "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/openai-safety-cases-update",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "date": "2026-12-22",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [
+    "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "Opening an OpenAI Office in Canada",
+   "date": "2026-12-22",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [
+    "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "title": "OSS Scanner: Early results and updates",
+   "date": "2026-12-22",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [],
+   "pending": true
+  },
+  {
+   "key": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "company": "Anthropic",
+   "source": "anthropic-site",
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "date": "2026-12-22",
+   "open_weights": false,
+   "fetched": "2026-12-23",
+   "points": [],
+   "pending": true
+  },
   {
    "key": "https://platform.openai.com/docs/changelog#2026-12-22",
    "company": "OpenAI",
