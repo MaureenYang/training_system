@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "seen": {
   "openai-news": [
    "https://openai.com/academy/applications-of-ai",
@@ -1357,6 +1357,7 @@
    "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
    "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
    "https://openai.com/index/supporting-nonprofit-and-community-innovation",
+   "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "https://openai.com/index/swe-lancer",
    "https://openai.com/index/sycophancy-in-gpt-4o",
    "https://openai.com/index/symposium-2019",
@@ -2323,6 +2324,20 @@
    "fetched": "2026-12-24",
    "points": [
     "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t matc"
+   ],
+   "pending": true
+  },
+  {
+   "key": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "company": "OpenAI",
+   "source": "openai-news",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine",
+   "date": "2026-12-23",
+   "open_weights": false,
+   "fetched": "2026-12-25",
+   "points": [
+    "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
    ],
    "pending": true
   },
